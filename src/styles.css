@@ -1408,6 +1408,7 @@ img {
 }
 
 .information-page p {
+  color: inherit;
   margin: 0;
 }
 
