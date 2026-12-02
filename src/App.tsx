@@ -8,8 +8,10 @@ import {Header} from './components/Header';
 import {Hero} from './components/Hero';
 import {IdentityIntro} from './components/IdentityIntro';
 import {IdentityPage} from './components/IdentityPage';
+import {PrivacyPage} from './components/PrivacyPage';
 import {SiteLink} from './components/SiteLink';
 import {Stats} from './components/Stats';
+import {SupportPage} from './components/SupportPage';
 import {TetiList} from './components/TetiList';
 import {useI18n} from './i18n';
 import {
@@ -144,6 +146,10 @@ export default function App() {
         <main>
           {route.kind === 'home' ? (
             <HomePage onConnectFallback={onConnectFallback} />
+          ) : route.kind === 'support' ? (
+            <SupportPage />
+          ) : route.kind === 'privacy' ? (
+            <PrivacyPage />
           ) : route.kind === 'identity' ? (
             <IdentityPage tetiId={route.tetiId} onConnectFallback={onConnectFallback} />
           ) : (

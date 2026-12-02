@@ -22,6 +22,14 @@ test('resolves canonical root identity URLs', () => {
   });
 });
 
+for (const page of ['support', 'privacy']) {
+  test(`resolves the ${page} page with or without a trailing slash`, () => {
+    assert.deepEqual(parseSiteRoute(`/${page}`), {kind: page});
+    assert.deepEqual(parseSiteRoute(`/${page}/`), {kind: page});
+    assert.deepEqual(parseSiteRoute(`/${page}/extra`), {kind: 'not-found'});
+  });
+}
+
 test('does not reinterpret invalid paths as identities', () => {
   assert.deepEqual(parseSiteRoute('/TETI_A83KD9X2Q'), {kind: 'not-found'});
   assert.deepEqual(parseSiteRoute('/id/teti_a83kd9x2q'), {kind: 'not-found'});

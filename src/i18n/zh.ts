@@ -134,6 +134,8 @@ export const zh: Record<MessageKey, string> = {
   'download.windows.version': '0.5.3 RC 2',
   'download.windows.action': '下载 Windows 版',
   'footer.github': 'GitHub',
+  'footer.support': '支持',
+  'footer.privacy': '隐私政策',
   'aria.primaryNavigation': '主导航',
   'aria.footerNavigation': '页脚导航',
   'aria.tetiHome': 'Teti.bot 首页',

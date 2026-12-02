@@ -5,6 +5,8 @@ const TETI_ID_PREFIX = 'teti_';
 
 export type SiteRoute =
   | {kind: 'home'}
+  | {kind: 'support'}
+  | {kind: 'privacy'}
   | {kind: 'identity'; tetiId: string}
   | {kind: 'not-found'};
 
@@ -12,6 +14,8 @@ const ROUTE_CHANGE_EVENT = 'teti:route-change';
 
 export function parseSiteRoute(pathname: string): SiteRoute {
   if (pathname === '/') return {kind: 'home'};
+  if (pathname === '/support' || pathname === '/support/') return {kind: 'support'};
+  if (pathname === '/privacy' || pathname === '/privacy/') return {kind: 'privacy'};
   const match = /^\/(teti_[a-z0-9]{9})\/?$/.exec(pathname);
   return match ? {kind: 'identity', tetiId: match[1]} : {kind: 'not-found'};
 }

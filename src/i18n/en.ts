@@ -139,6 +139,8 @@ export const en = {
   'download.windows.version': '0.5.3 RC 2',
   'download.windows.action': 'Download for Windows',
   'footer.github': 'GitHub',
+  'footer.support': 'Support',
+  'footer.privacy': 'Privacy Policy',
   'aria.primaryNavigation': 'Primary navigation',
   'aria.footerNavigation': 'Footer navigation',
   'aria.tetiHome': 'Teti.bot home',
