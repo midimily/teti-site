@@ -10,7 +10,7 @@ export function PrivacyPage() {
   return (
     <article className="information-page privacy-page" lang="en" aria-labelledby="privacy-title">
       <h1 id="privacy-title">TetiBot Privacy Policy</h1>
-      <p className="policy-date">Last updated: <time dateTime="2026-12-02">December 2, 2026</time></p>
+      <p className="policy-date">Last updated: <time dateTime="2026-12-03">December 3, 2026</time></p>
       <p>TetiBot (“Teti,” “we,” “us,” or “our”) is operated by Shenzhen Midi Consulting Co., Ltd.</p>
       <p>
         This Privacy Policy explains how TetiBot and its associated Teti Network services handle
@@ -158,12 +158,21 @@ export function PrivacyPage() {
           separately.
         </p>
         <p>
-          <strong>Network identity and relationship records.</strong> Identity records, registered
-          client instances, public profiles, relay bindings, relationship records, and associated
-          audit records are stored persistently. The current implementation does not apply a
-          general automatic age-based deletion rule to these records. They may remain until an
-          administrative deletion or cleanup process removes them. Revoking a connection or client
-          does not necessarily erase its historical record.
+          <strong>Network identity and relationship records.</strong> Teti Network stores identity
+          records, registered client instances, public profiles, relay-routing bindings,
+          relationships, and associated operational records to provide its services. When you use
+          the in-app account-deletion feature, Network automatically removes your identity and its
+          associated online records. Revoking an individual connection or client is different from
+          deleting your account and may not remove all associated historical records.
+        </p>
+        <p>
+          <strong>Account-deletion receipts.</strong> After account deletion completes, Network
+          retains a minimal completion receipt for 30 days so that the app can confirm the result,
+          including after a restart or connection interruption. The receipt contains a random
+          operation identifier, processing status, timestamps, and verification digests. It does
+          not retain your deleted account’s identifier, nickname, public keys, or mailbox address.
+          Existing short-lived security records used to prevent request replay may remain until
+          their 120-second expiration.
         </p>
         <p>
           <strong>Online availability.</strong> Presence reports have validity periods of 20, 45,
@@ -211,6 +220,11 @@ export function PrivacyPage() {
           administrative removal occurs.
         </p>
         <p>
+          Confirmation of account deletion covers online Network records and the local data
+          removed by the app. It does not certify that every historical server backup or
+          infrastructure log has been erased.
+        </p>
+        <p>
           <strong>Support correspondence.</strong> Support messages are handled through our
           support mailbox. Teti does not enforce an automatic deletion period for those emails.
           You may contact us to request review or deletion of information held in connection with
@@ -219,29 +233,50 @@ export function PrivacyPage() {
       </section>
 
       <section>
-        <h2>8. Local Reset, Account Deletion, and Recovery</h2>
+        <h2>8. Account Deletion and Recovery</h2>
         <p>
-          The current application provides a local reset operation that removes the local Teti
-          profile, including local credentials, connection caches, messages, tasks, and memory.
+          In the macOS App Store version of Teti, you can initiate account deletion from{' '}
+          <strong>Settings → Delete account</strong>. In the Chinese interface, this option is
+          labeled <strong lang="zh">“销户”</strong>. Read the explanation and confirm your decision
+          to begin.
         </p>
         <p>
-          Local reset does not delete the server-side Teti Network identity or associated Network
-          records. The current application does not provide a complete in-app server-side account
-          deletion workflow.
+          Teti automatically submits an authenticated deletion request to Teti Network and
+          displays its progress. Collaboration pauses while deletion is pending. If your
+          connection is interrupted or you close the app, reopening Teti resumes checking the same
+          request. You do not need to contact support or visit a website to complete the normal
+          deletion process.
         </p>
         <p>
-          For requests concerning information held by us, contact{' '}
-          <a href="mailto:teti@qmm.ee">teti@qmm.ee</a>. We may need information sufficient to
-          verify your relationship to the relevant identity. Do not send us your private keys.
+          Network deletes your online identity, registered client instances, public profile,
+          relationships, invitations, authorization records, relay-routing bindings, and
+          associated online operational records. After the app verifies that Network has completed
+          deletion, it removes the local Teti profile, including private keys, connection caches,
+          local messages, task records, app-managed attachments, and memory. If local cleanup is
+          interrupted, the app resumes it before allowing normal use.
         </p>
         <p>
-          If your private keys are permanently deleted and no usable backup or other authorized
-          copy remains, access to the corresponding identity may be permanently lost. A public key
-          cannot be used to reconstruct its missing private key.
+          This operation does not request deletion of your <strong>mail.seep.im</strong> mailbox,
+          either directly from the app or through Teti Network. Removing a Network relay-routing
+          binding does not delete the mailbox itself. The mail provider manages mailbox and
+          message retention separately, as described in Section 7.
         </p>
         <p>
-          Deleting local data does not automatically remove information already held by
-          collaborators, external AI providers, or independent backups.
+          Account deletion does not erase copies already stored on collaborators’ devices,
+          information held by external AI providers, files you exported outside Teti, or
+          independent device backups. Historical Network backups and infrastructure logs are
+          subject to the separate retention arrangements described in Section 7.
+        </p>
+        <p>
+          Account deletion is irreversible through Teti’s normal account flow. Deleted private
+          keys cannot be reconstructed from their public keys. Teti does not automatically create
+          a replacement account after deletion. Any subsequently created account is a separate
+          identity and does not restore the deleted account’s connections or task history.
+        </p>
+        <p>
+          For privacy questions, contact <a href="mailto:teti@qmm.ee"><strong>teti@qmm.ee</strong></a>.
+          Do not send us private keys, passwords, or access tokens. Contacting support is not a
+          prerequisite for using the in-app account-deletion feature.
         </p>
       </section>
 
