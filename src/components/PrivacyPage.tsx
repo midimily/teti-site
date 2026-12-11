@@ -10,7 +10,7 @@ export function PrivacyPage() {
   return (
     <article className="information-page privacy-page" lang="en" aria-labelledby="privacy-title">
       <h1 id="privacy-title">TetiBot Privacy Policy</h1>
-      <p className="policy-date">Last updated: <time dateTime="2026-12-03">December 3, 2026</time></p>
+      <p className="policy-date">Last updated: <time dateTime="2026-12-11">December 11, 2026</time></p>
       <p>TetiBot (“Teti,” “we,” “us,” or “our”) is operated by Shenzhen Midi Consulting Co., Ltd.</p>
       <p>
         This Privacy Policy explains how TetiBot and its associated Teti Network services handle
@@ -93,6 +93,72 @@ export function PrivacyPage() {
           Teti private identity keys are not included in the task context that Teti assembles for
           AI execution.
         </p>
+
+        <section aria-labelledby="codex-execution">
+          <h3 id="codex-execution">Optional Codex execution with your ChatGPT account</h3>
+          <p>
+            Teti is operated by Shenzhen Midi Consulting Co., Ltd. You can contact us at{' '}
+            <a href="mailto:teti@qmm.ee">teti@qmm.ee</a>.
+          </p>
+          <p>
+            The Mac App Store edition includes an optional Codex connection. If you choose to
+            connect, your browser opens OpenAI's authorization service. OpenAI handles your
+            ChatGPT sign-in and asks you to authorize Teti. Teti does not receive your ChatGPT
+            password. Subject to your authorization, Teti receives account identifiers and basic
+            profile information, such as your email address, along with credentials that allow
+            it to use your eligible ChatGPT plan and renew the connection.
+          </p>
+          <p>
+            Teti stores the connection credentials, account label, registration identifiers,
+            selected model and connection preferences in its local macOS app sandbox. These are
+            separate from your Teti identity. Teti does not synchronize your ChatGPT credentials
+            or account email to Teti Network, or share them with collaborators. OpenAI receives
+            the information necessary to register the connection, authenticate requests and
+            provide the service, including a random installation identifier and normal network
+            request information.
+          </p>
+          <p>
+            When you approve a collaboration task for local Codex execution, Teti sends the task
+            text, relevant task context and selected image inputs to OpenAI to generate a
+            response. The bundled Codex process runs on your Mac; model inference uses OpenAI's
+            online service. The resulting text is kept in the local task history and returned to
+            the requesting collaborator through Teti's collaboration transport. Share only
+            information that you are entitled to disclose to both the collaborator and the AI
+            provider.
+          </p>
+          <p>
+            This connection does not import your existing ChatGPT conversations or your Teti
+            private key. The App Store edition does not enable arbitrary shell execution,
+            workspace file modification, external plugins, MCP tools or image generation through
+            this feature. It does not automatically upload your photo library or unrelated local
+            files.
+          </p>
+          <p>
+            OpenAI processes information under its applicable terms and privacy notices. Account
+            eligibility, available models, usage limits, service availability and retention are
+            controlled by OpenAI. Teti requests that responses not be stored as retrievable
+            response objects, but this setting is not a promise that OpenAI retains no
+            operational, security or other data. See <a href="https://openai.com/policies/privacy-policy/">https://openai.com/policies/privacy-policy/</a>{' '}
+            for OpenAI's privacy information.
+          </p>
+          <p>
+            You can disconnect the active ChatGPT connection in Teti Settings. This cancels
+            running Codex tasks on this Mac, removes the active connection's locally stored
+            access/refresh credentials and attempts to revoke its authorization at OpenAI. If
+            revocation cannot be confirmed, Teti displays a warning; you can also manage the
+            authorization through your OpenAI account. Registration identifiers and the account
+            label may remain locally to support reconnection. Disconnecting one account does not
+            delete other saved account connections or previous task records.
+          </p>
+          <p>
+            Deleting your Teti account is a separate operation. After Network confirms
+            completion, Teti removes the local profile, including its saved ChatGPT connection
+            data. Teti also attempts to revoke the active ChatGPT authorization during this
+            process. It does not delete your OpenAI account, cancel your ChatGPT subscription,
+            delete a Relay mailbox, or remove copies already held by collaborators or external
+            services. Manage those accounts and copies with the relevant provider or recipient.
+          </p>
+        </section>
       </section>
 
       <section>

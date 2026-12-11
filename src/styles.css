@@ -1397,7 +1397,8 @@ img {
 }
 
 .information-page h1,
-.information-page h2 {
+.information-page h2,
+.privacy-page h3 {
   color: var(--teti-ink);
   line-height: 1.2;
 }
@@ -1443,6 +1444,15 @@ img {
   padding: 16px 20px;
   border-radius: var(--teti-radius);
   background: var(--teti-surface);
+}
+
+.privacy-page h3 {
+  margin: 24px 0 12px;
+  font-size: 1.05rem;
+}
+
+.privacy-page a {
+  overflow-wrap: anywhere;
 }
 
 .privacy-page p + p {
